@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment files
+.venv/
+venv/
+env/
+
+# Large data and model artifacts
+*.csv
+*.pth
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
